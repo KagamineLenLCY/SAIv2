@@ -1,0 +1,16 @@
+tidstr=S:pathbevl
+xidstr=S:
+vkc=I:0
+tabflt=I:0
+tfmode=I:0
+bzintf=I:0
+name=U:倒角
+addt=U:
+.
+bevelsw=I:0
+bevellen=F:0
+bevelrnd=I:100
+.
+.
+.
+--EOF--
