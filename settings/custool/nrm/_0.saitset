@@ -1,12 +1,13 @@
-curgid=I:2
-tabno=I:0
+curgid=I:6
+prvgid=I:6
+tabno=I:1
 newgid=I:0
-prvgid=I:2
 .
 0=1
 1=2
 2=3
 3=4
 4=5
+5=6
 .
 --EOF--
